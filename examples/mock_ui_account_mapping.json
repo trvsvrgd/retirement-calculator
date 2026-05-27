@@ -1,0 +1,26 @@
+{
+  "accountName": "LOL 401K",
+  "assetType": "Pre-Tax",
+  "columnIndex": 2,
+  "snapshotCount": 78,
+  "sampleSnapshots": [
+    {
+      "accountName": "LOL 401K",
+      "balance": 50200.0,
+      "assetType": "Pre-Tax",
+      "timestamp": "2017-08-01T00:00:00+00:00"
+    },
+    {
+      "accountName": "LOL 401K",
+      "balance": 57700.0,
+      "assetType": "Pre-Tax",
+      "timestamp": "2017-12-01T00:00:00+00:00"
+    },
+    {
+      "accountName": "LOL 401K",
+      "balance": 68600.0,
+      "assetType": "Pre-Tax",
+      "timestamp": "2018-08-01T00:00:00+00:00"
+    }
+  ]
+}

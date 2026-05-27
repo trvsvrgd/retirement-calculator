@@ -1,0 +1,12 @@
+[project]
+name = "retirement-calculator"
+version = "0.1.0"
+description = "Retirement planning engine scaffolding over historical balance sheet snapshots."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7,<3",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+cache_dir = ".pytest_tmp/cache"
