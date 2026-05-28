@@ -5,3 +5,8 @@ __pycache__/
 .venv/
 dist/
 build/
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+data/projects/*.json
+*.egg-info/

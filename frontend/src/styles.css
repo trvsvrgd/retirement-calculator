@@ -1,0 +1,432 @@
+:root {
+  color: #1f2933;
+  background: #f5f7f9;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.side-nav {
+  background: #17202a;
+  color: #f8fafc;
+  padding: 18px 14px;
+}
+
+.brand-block {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.brand-block span {
+  display: block;
+  color: #b8c2cc;
+  font-size: 12px;
+}
+
+.nav-button {
+  width: 100%;
+  min-height: 42px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  color: #cbd5df;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.nav-button svg {
+  width: 18px;
+}
+
+.nav-button.active,
+.nav-button:hover {
+  background: #263340;
+  color: #ffffff;
+}
+
+.workspace {
+  min-width: 0;
+  padding: 18px 22px;
+}
+
+.top-bar,
+.section-heading,
+.button-row,
+.status-strip,
+.icon-button,
+.upload-button {
+  display: flex;
+  align-items: center;
+}
+
+.top-bar {
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #d7dde3;
+}
+
+.top-bar label,
+.control-stack label,
+.number-field {
+  display: block;
+  color: #52606d;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.top-bar input {
+  width: 320px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #c8d1da;
+  background: #ffffff;
+  color: #1f2933;
+  padding: 8px 9px;
+}
+
+textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 18px;
+  align-items: start;
+}
+
+.main-flow {
+  min-width: 0;
+}
+
+.section-band {
+  padding: 18px 0;
+  border-bottom: 1px solid #d7dde3;
+}
+
+.section-heading {
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.section-heading span {
+  color: #52606d;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2 {
+  margin-bottom: 0;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.65fr);
+  gap: 16px;
+}
+
+.control-stack {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.icon-button,
+.upload-button,
+.wide-action {
+  gap: 8px;
+  border: 1px solid #1f6f8b;
+  background: #1f6f8b;
+  color: #ffffff;
+  padding: 9px 12px;
+  min-height: 38px;
+  text-decoration: none;
+}
+
+.upload-button input {
+  display: none;
+}
+
+.wide-action {
+  justify-content: center;
+}
+
+.button-row {
+  gap: 8px;
+}
+
+.quiet {
+  color: #52606d;
+}
+
+.issue {
+  border-left: 3px solid #c2410c;
+  padding-left: 10px;
+  color: #7c2d12;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  display: inline-block;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.dot.ok {
+  background: #0f766e;
+}
+
+.dot.warn {
+  background: #c2410c;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+th,
+td {
+  border-bottom: 1px solid #e0e6ed;
+  padding: 8px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  color: #52606d;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+td input,
+td select {
+  min-width: 120px;
+}
+
+.assumption-grid,
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.number-field {
+  display: grid;
+  gap: 6px;
+  text-transform: none;
+}
+
+.live-preview {
+  position: sticky;
+  top: 16px;
+  background: #ffffff;
+  border: 1px solid #d7dde3;
+  padding: 16px;
+}
+
+.meter {
+  height: 12px;
+  background: #e0e6ed;
+  margin: 8px 0;
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  background: #0f766e;
+}
+
+.verdict {
+  padding: 10px;
+  margin: 12px 0;
+  font-weight: 700;
+}
+
+.verdict.good {
+  background: #d8f3dc;
+  color: #14532d;
+}
+
+.verdict.bad {
+  background: #fee2e2;
+  color: #7f1d1d;
+}
+
+.metric-list div,
+.detail-list div,
+.audit-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e6ed;
+}
+
+dt,
+.audit-list span {
+  color: #52606d;
+}
+
+dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.message {
+  background: #f8fafc;
+  padding: 10px;
+  border-left: 3px solid #1f6f8b;
+}
+
+.summary-tile {
+  background: #ffffff;
+  border: 1px solid #d7dde3;
+  padding: 16px;
+}
+
+.summary-tile span {
+  color: #52606d;
+}
+
+.summary-tile strong {
+  display: block;
+  font-size: 24px;
+}
+
+.dashboard-span {
+  grid-column: 1 / -1;
+}
+
+.stories-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.44fr) minmax(0, 0.56fr);
+  gap: 18px;
+  padding-top: 18px;
+}
+
+.story-list,
+.story-detail {
+  background: #ffffff;
+  border: 1px solid #d7dde3;
+  padding: 16px;
+}
+
+.story-row {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #e0e6ed;
+  background: transparent;
+  padding: 12px 0;
+  text-align: left;
+}
+
+.story-row.active {
+  color: #1f6f8b;
+  font-weight: 700;
+}
+
+.status {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 7px;
+  background: #e0e6ed;
+  color: #1f2933;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status.implemented {
+  background: #d8f3dc;
+  color: #14532d;
+}
+
+.status.partial {
+  background: #fef3c7;
+  color: #78350f;
+}
+
+.status.planned,
+.status.blocked {
+  background: #fee2e2;
+  color: #7f1d1d;
+}
+
+.settings-panel {
+  max-width: 760px;
+}
+
+code {
+  background: #e0e6ed;
+  padding: 2px 5px;
+}
+
+@media (max-width: 980px) {
+  .app-shell,
+  .content-grid,
+  .two-column,
+  .stories-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .side-nav {
+    position: static;
+  }
+
+  .live-preview {
+    position: static;
+  }
+}

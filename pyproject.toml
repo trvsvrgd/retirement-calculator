@@ -4,9 +4,16 @@ version = "0.1.0"
 description = "Retirement planning engine scaffolding over historical balance sheet snapshots."
 requires-python = ">=3.11"
 dependencies = [
+    "fastapi>=0.110,<1",
     "pydantic>=2.7,<3",
+    "python-multipart>=0.0.9,<1",
+    "uvicorn[standard]>=0.29,<1",
 ]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
 cache_dir = ".pytest_tmp/cache"
+
+[tool.setuptools.packages.find]
+include = ["api*", "engine*", "ingestion*", "schemas*"]
+exclude = ["data*", "frontend*", "tests*"]

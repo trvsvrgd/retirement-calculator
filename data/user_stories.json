@@ -1,0 +1,122 @@
+[
+  {
+    "id": "story-messy-budget-parse",
+    "persona": "retirement planner",
+    "story": "As a retirement planner, I want to upload or paste a messy budget so the system can attempt to structure it.",
+    "status": "implemented",
+    "navigationPath": "Setup > Budget intake > Paste messy budget > Parse with local Ollama",
+    "howToUse": "Open Setup, paste budget notes into the Budget intake panel, select an installed Ollama model, and choose Parse with local Ollama. The generated rows appear as draft data for review.",
+    "fulfilledBy": ["Budget intake parser", "Ollama health check", "Review-only parser drafts"],
+    "acceptanceCriteria": ["Parser uses local Ollama only", "Draft rows include amounts, cadence, confidence, and source text", "Parser failures appear as review issues"],
+    "knownGaps": ["CSV account ingestion is implemented; XLSX upload remains planned for a later slice."],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-review-parsed-fields",
+    "persona": "retirement planner",
+    "story": "As a retirement planner, I want to review and edit every parsed field before it affects my plan.",
+    "status": "implemented",
+    "navigationPath": "Setup > Budget review",
+    "howToUse": "After parsing, edit category, monthly amount, annual amount, cadence, inflation category, enabled state, and notes in the review table. Confirmed rows are the only rows used for simulation.",
+    "fulfilledBy": ["Editable budget table", "Confirm draft rows action"],
+    "acceptanceCriteria": ["Parsed rows are not auto-applied", "Every row field is editable", "Simulation reads confirmed structured budget rows"],
+    "knownGaps": [],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-manual-budget-entry",
+    "persona": "retirement planner",
+    "story": "As a retirement planner, I want to bypass raw parsing and jump directly into structured text or form input.",
+    "status": "implemented",
+    "navigationPath": "Setup > Budget review > Add row",
+    "howToUse": "Open Setup and add structured budget rows directly without using the parser. Rows can be edited and simulated immediately.",
+    "fulfilledBy": ["Manual Add row action", "Editable structured budget table"],
+    "acceptanceCriteria": ["Manual budget entry works when Ollama is offline", "Rows can be simulated without parser output"],
+    "knownGaps": [],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-life-phases",
+    "persona": "budget planner",
+    "story": "As a budget planner, I want default life phases I can edit and apply to spending categories.",
+    "status": "implemented",
+    "navigationPath": "Setup > Life phases",
+    "howToUse": "Review the default Current Life, College Window, Early Retirement, and Late Retirement phases. Edit age ranges and category override amounts before running the simulation.",
+    "fulfilledBy": ["Default phase table", "Category overwrite editor", "Deterministic engine phase detection"],
+    "acceptanceCriteria": ["Default phases are visible", "Phase age ranges and overrides are editable", "Simulation applies active phase overrides"],
+    "knownGaps": ["Drag-and-drop timeline blocks are planned after the first functional UI."],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-spending-category-catalog",
+    "persona": "budget planner",
+    "story": "As a budget planner, I want a comprehensive spending-category table.",
+    "status": "partial",
+    "navigationPath": "Setup > Budget review",
+    "howToUse": "Use the structured budget table to add, edit, enable, or disable spending rows. The table acts as the current category catalog for simulation.",
+    "fulfilledBy": ["Budget review table", "Manual row creation"],
+    "acceptanceCriteria": ["Rows show category, amount, cadence, inflation category, enabled state, and notes"],
+    "knownGaps": ["A seeded comprehensive category library is not yet complete."],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-inflation-baselines",
+    "persona": "budget planner",
+    "story": "As a budget planner, I want visible inflation assumptions so I understand future-dollar effects.",
+    "status": "implemented",
+    "navigationPath": "Setup > Strategic events and assumptions",
+    "howToUse": "Open the assumptions panel to review baseline CPI, healthcare, education, housing, and lifestyle coefficients, plus asset-class growth rates.",
+    "fulfilledBy": ["Assumptions editor", "Category-specific inflation coefficients", "Asset-type growth settings"],
+    "acceptanceCriteria": ["Inflation assumptions are visible", "Values can be edited", "Simulation uses the edited assumptions"],
+    "knownGaps": [],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-ledger-verification",
+    "persona": "retirement planner",
+    "story": "As a retirement planner, I want spreadsheet account classifications verified before the ledger is trusted.",
+    "status": "implemented",
+    "navigationPath": "Setup > Ledger verification",
+    "howToUse": "Upload a CSV balance sheet or review sample accounts. Confirm each account name, tax wrapper, latest balance, and snapshot count before simulation.",
+    "fulfilledBy": ["Spreadsheet ingestion endpoint", "Account classification table", "Immutable ledger validation"],
+    "acceptanceCriteria": ["Detected accounts are listed", "Tax wrappers are visible and editable in UI state", "Simulation validates the ledger"],
+    "knownGaps": ["XLSX parsing remains planned."],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-live-viability",
+    "persona": "retirement planner",
+    "story": "As a retirement planner, I want a live viability preview as I edit the plan.",
+    "status": "implemented",
+    "navigationPath": "Setup > Live viability preview",
+    "howToUse": "Edit budget rows, life phases, account balances, or assumptions. The sticky preview can run the deterministic simulation and show viability, success percent, exhaustion age, messages, and audit rows.",
+    "fulfilledBy": ["Simulation endpoint", "Sticky preview panel", "Audit drill-down"],
+    "acceptanceCriteria": ["Preview shows viability verdict", "Preview shows success percent and exhaustion age", "Audit rows are available"],
+    "knownGaps": ["Automatic debounce simulation can be improved; current v1 uses explicit Run simulation."],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-user-story-guide",
+    "persona": "product manager",
+    "story": "As a product manager, I want a User Stories page where I can review requirements, click a story, and see how to accomplish it in the UI.",
+    "status": "implemented",
+    "navigationPath": "User Stories",
+    "howToUse": "Open User Stories from the main navigation, select a story, and review status, navigation path, how-to-use text, fulfilled-by features, acceptance criteria, and known gaps.",
+    "fulfilledBy": ["User story registry", "User Stories route", "Story detail panel"],
+    "acceptanceCriteria": ["Stories are listed", "Each story opens detail guidance", "Incomplete stories are visibly marked"],
+    "knownGaps": [],
+    "lastUpdated": "2026-05-27"
+  },
+  {
+    "id": "story-incomplete-requirements",
+    "persona": "product manager",
+    "story": "As a product manager, I want incomplete user stories to be obvious when the app cannot explain how the story is fulfilled.",
+    "status": "implemented",
+    "navigationPath": "User Stories > Status filter",
+    "howToUse": "Open User Stories and look for planned, partial, or blocked status labels. Stories with known gaps show those gaps in the detail panel.",
+    "fulfilledBy": ["Story status labels", "Known gaps panel", "Completion rule in registry"],
+    "acceptanceCriteria": ["Unfulfilled stories are not marked implemented", "Known gaps are visible"],
+    "knownGaps": [],
+    "lastUpdated": "2026-05-27"
+  }
+]
